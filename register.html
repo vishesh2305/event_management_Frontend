@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - College Events</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>CollegeEvents</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="events.html" class="nav-link">Events</a></li>
+                <li><a href="register.html" class="nav-link active">Register</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <!-- Mobile menu button -->
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Event Registration</h1>
+            <p>Sign up for upcoming events and activities</p>
+        </div>
+    </section>
+
+    <!-- Registration Form Section -->
+    <section class="registration-section">
+        <div class="container">
+            <div class="form-container">
+                <h2>Register for an Event</h2>
+                <p>Fill in the details below to register for your chosen event. All fields marked with * are required.</p>
+                
+                <form id="registrationForm" class="registration-form">
+                    <!-- Personal Information -->
+                    <div class="form-section">
+                        <h3>Personal Information</h3>
+                        
+                        <div class="form-group">
+                            <label for="fullName">Full Name *</label>
+                            <input type="text" id="fullName" name="fullName" required placeholder="Enter your full name">
+                            <span class="error-message" id="nameError"></span>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required placeholder="your.email@college.edu">
+                                <span class="error-message" id="emailError"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="10-digit mobile number">
+                                <span class="error-message" id="phoneError"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="studentId">Student ID *</label>
+                                <input type="text" id="studentId" name="studentId" required placeholder="Your college ID">
+                                <span class="error-message" id="idError"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="department">Department *</label>
+                                <select id="department" name="department" required>
+                                    <option value="">Select Department</option>
+                                    <option value="cse">Computer Science</option>
+                                    <option value="ece">Electronics & Communication</option>
+                                    <option value="mech">Mechanical Engineering</option>
+                                    <option value="civil">Civil Engineering</option>
+                                    <option value="it">Information Technology</option>
+                                    <option value="other">Other</option>
+                                </select>
+                                <span class="error-message" id="deptError"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="year">Year of Study *</label>
+                            <select id="year" name="year" required>
+                                <option value="">Select Year</option>
+                                <option value="1">1st Year</option>
+                                <option value="2">2nd Year</option>
+                                <option value="3">3rd Year</option>
+                                <option value="4">4th Year</option>
+                                <option value="pg">Post Graduate</option>
+                            </select>
+                            <span class="error-message" id="yearError"></span>
+                        </div>
+                    </div>
+
+                    <!-- Event Selection -->
+                    <div class="form-section">
+                        <h3>Event Selection</h3>
+                        
+                        <div class="form-group">
+                            <label for="event">Select Event *</label>
+                            <select id="event" name="event" required>
+                                <option value="">Choose an event</option>
+                                <option value="techfest">Tech Fest 2025 (Sept 10-12)</option>
+                                <option value="cultural">Cultural Night (Sept 20)</option>
+                                <option value="sports">Sports Week (Oct 1-7)</option>
+                                <option value="research">Research Symposium (Oct 15)</option>
+                                <option value="coding">Coding Marathon (Oct 22)</option>
+                                <option value="music">Music Festival (Nov 5)</option>
+                                <option value="career">Career Fair (Nov 15-16)</option>
+                                <option value="aiml">AI/ML Workshop (Nov 25)</option>
+                                <option value="marathon">Marathon 2025 (Dec 1)</option>
+                            </select>
+                            <span class="error-message" id="eventError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="teamName">Team Name (if applicable)</label>
+                            <input type="text" id="teamName" name="teamName" placeholder="Enter team name for group events">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="teamMembers">Team Members (if applicable)</label>
+                            <textarea id="teamMembers" name="teamMembers" rows="3" placeholder="Enter names of team members, one per line"></textarea>
+                        </div>
+                    </div>
+
+                    <!-- Additional Information -->
+                    <div class="form-section">
+                        <h3>Additional Information</h3>
+                        
+                        <div class="form-group">
+                            <label for="dietary">Dietary Restrictions</label>
+                            <select id="dietary" name="dietary">
+                                <option value="none">None</option>
+                                <option value="vegetarian">Vegetarian</option>
+                                <option value="vegan">Vegan</option>
+                                <option value="other">Other (specify in comments)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="comments">Comments or Special Requirements</label>
+                            <textarea id="comments" name="comments" rows="3" placeholder="Any additional information you'd like to share"></textarea>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <label>
+                                <input type="checkbox" id="terms" name="terms" required>
+                                <span>I agree to the terms and conditions and event guidelines *</span>
+                            </label>
+                            <span class="error-message" id="termsError"></span>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <label>
+                                <input type="checkbox" id="updates" name="updates">
+                                <span>Send me updates about future events</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <div class="form-actions">
+                        <button type="submit" class="btn-primary">Register Now</button>
+                        <button type="reset" class="btn-secondary">Clear Form</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Side Information -->
+            <div class="registration-info">
+                <div class="info-box">
+                    <h3>Registration Guidelines</h3>
+                    <ul>
+                        <li>Registration closes 5 days before each event</li>
+                        <li>You will receive a confirmation email after registration</li>
+                        <li>Carry your college ID card to all events</li>
+                        <li>Registration fees (if any) should be paid at the venue</li>
+                        <li>For team events, only the team leader needs to register</li>
+                    </ul>
+                </div>
+
+                <div class="info-box">
+                    <h3>Need Help?</h3>
+                    <p>If you face any issues during registration, contact us:</p>
+                    <p><strong>Email:</strong> events@college.edu</p>
+                    <p><strong>Phone:</strong> (555) 123-4567</p>
+                    <p><strong>Office Hours:</strong> Mon-Fri, 9 AM - 5 PM</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>CollegeEvents</h3>
+                    <p>Your gateway to campus activities and memories.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="events.html">All Events</a></li>
+                        <li><a href="register.html">Register</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: events@college.edu</p>
+                    <p>Phone: (555) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 College Events. Student Project.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

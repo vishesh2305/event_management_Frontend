@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - College Events</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>CollegeEvents</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="events.html" class="nav-link">Events</a></li>
+                <li><a href="register.html" class="nav-link">Register</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>Get in touch with our events team</p>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>Get In Touch</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. We're here to help with any questions about our events, registration, or general inquiries.</p>
+                    
+                    <div class="contact-cards">
+                        <div class="contact-card">
+                            <div class="contact-icon">📍</div>
+                            <h3>Visit Us</h3>
+                            <p>Student Activity Center<br>
+                            College Campus, Building A<br>
+                            123 University Road<br>
+                            City, State 12345</p>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-icon">📞</div>
+                            <h3>Call Us</h3>
+                            <p><strong>Main Office:</strong> (555) 123-4567<br>
+                            <strong>Student Helpline:</strong> (555) 123-4568<br>
+                            <strong>Hours:</strong> Mon-Fri, 9 AM - 5 PM</p>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-icon">✉️</div>
+                            <h3>Email Us</h3>
+                            <p><strong>General:</strong> events@college.edu<br>
+                            <strong>Technical:</strong> techevents@college.edu<br>
+                            <strong>Cultural:</strong> culture@college.edu</p>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-icon">🌐</div>
+                            <h3>Follow Us</h3>
+                            <p>Stay updated with our events:<br>
+                            Facebook: @CollegeEvents<br>
+                            Instagram: @college_events<br>
+                            Twitter: @collegeevents</p>
+                        </div>
+                    </div>
+
+                    <div class="team-section">
+                        <h3>Events Committee</h3>
+                        <div class="team-grid">
+                            <div class="team-member">
+                                <h4>Dr. John Smith</h4>
+                                <p>Faculty Coordinator</p>
+                                <p>john.smith@college.edu</p>
+                            </div>
+                            <div class="team-member">
+                                <h4>Sarah Johnson</h4>
+                                <p>Student President</p>
+                                <p>sarah.j@student.college.edu</p>
+                            </div>
+                            <div class="team-member">
+                                <h4>Mike Wilson</h4>
+                                <p>Technical Head</p>
+                                <p>mike.w@student.college.edu</p>
+                            </div>
+                            <div class="team-member">
+                                <h4>Emily Davis</h4>
+                                <p>Cultural Secretary</p>
+                                <p>emily.d@student.college.edu</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <h2>Send Us a Message</h2>
+                    <p>Have a question or suggestion? We'd love to hear from you!</p>
+                    
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="contactName">Your Name *</label>
+                            <input type="text" id="contactName" name="contactName" required placeholder="Enter your full name">
+                            <span class="error-message" id="contactNameError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactEmail">Email Address *</label>
+                            <input type="email" id="contactEmail" name="contactEmail" required placeholder="your.email@example.com">
+                            <span class="error-message" id="contactEmailError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactPhone">Phone Number</label>
+                            <input type="tel" id="contactPhone" name="contactPhone" placeholder="Your contact number">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Select a subject</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="registration">Registration Help</option>
+                                <option value="technical">Technical Issue</option>
+                                <option value="suggestion">Suggestion</option>
+                                <option value="complaint">Complaint</option>
+                                <option value="partnership">Partnership/Sponsorship</option>
+                                <option value="other">Other</option>
+                            </select>
+                            <span class="error-message" id="subjectError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="6" required placeholder="Type your message here..."></textarea>
+                            <span class="error-message" id="messageError"></span>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <label>
+                                <input type="checkbox" id="contactCopy" name="contactCopy">
+                                <span>Send me a copy of this message</span>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="faq-section">
+                <h2>Frequently Asked Questions</h2>
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <h4>How do I register for an event?</h4>
+                        <p>Simply visit our Registration page, fill in the required details, select your event, and submit the form. You'll receive a confirmation email.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>Is there a registration fee?</h4>
+                        <p>Some events have a nominal registration fee which will be mentioned in the event details. Payment is usually collected at the venue.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>Can I participate in multiple events?</h4>
+                        <p>Yes! You can register for multiple events as long as their timings don't clash.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>How will I know if my registration is confirmed?</h4>
+                        <p>You will receive an email confirmation immediately after successful registration.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>Can external students participate?</h4>
+                        <p>Some events are open to external participants. Check individual event details for eligibility.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>Who should I contact for sponsorship opportunities?</h4>
+                        <p>For sponsorship and partnership queries, please email us at partnerships@college.edu</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="map-section">
+                <h2>Find Us On Campus</h2>
+                <div class="map-placeholder">
+                    <p>🗺️ Interactive Map Coming Soon</p>
+                    <p>Student Activity Center - Building A, First Floor</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>CollegeEvents</h3>
+                    <p>Your gateway to campus activities and memories.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="events.html">All Events</a></li>
+                        <li><a href="register.html">Register</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: events@college.edu</p>
+                    <p>Phone: (555) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 College Events. Student Project.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
